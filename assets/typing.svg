@@ -17,7 +17,7 @@
 
                                 <path id='path0'>
                             <!-- Single line -->
-                                <animate id='d0' attributeName='d' begin='0s;d2.end'
+                                <animate id='d0' attributeName='d' begin='-1300ms;d2.end'
                     dur='6200ms' fill='remove'
                     values='m0,22.5 h0 ; m0,22.5 h780 ; m0,22.5 h780 ; m0,22.5 h0' keyTimes='0;0.64516129032258;0.83870967741935;1' />
                     </path>
