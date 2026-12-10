@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="Cason Skye — MSc CIE at CUHK-Shenzhen, ex-Huawei and Hikvision" />
+  <img src="https://raw.githubusercontent.com/shi2644/shi2644/main/assets/banner.svg" width="100%" alt="Cason Skye — MSc CIE at CUHK-Shenzhen, ex-Huawei and Hikvision" />
 </div>
 
 <div align="center">
