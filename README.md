@@ -3,11 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shi2644/shi2644/main/assets/typing-line.svg" width="780" alt="Building LLM applications end to end" />
-</div>
-
-<div align="center">
-  <sub><a href="#education">Education</a> · <a href="#experience">Experience</a> · <a href="#projects">Projects</a> · <a href="#stack">Stack</a> · <a href="#contact">Contact</a></sub>
+  <sub><a href="#about">About</a> · <a href="#education">Education</a> · <a href="#experience">Experience</a> · <a href="#projects">Projects</a> · <a href="#stack">Stack</a> · <a href="#contact">Contact</a></sub>
 </div>
 
 ## About
@@ -45,11 +41,10 @@ B.Eng., Software Engineering · `2020 – 2024` · GPA 3.87 · 211 university
 
 <table>
 <tr>
-<td width="40%" align="center" valign="middle">
-  <a href="https://github.com/shi2644/MailKit"><img src="https://raw.githubusercontent.com/shi2644/MailKit/main/docs/assets/showcase/v1/page_01.png" width="148" alt="MailKit — welcome screen" /></a>
-  <a href="https://github.com/shi2644/MailKit"><img src="https://raw.githubusercontent.com/shi2644/MailKit/main/docs/assets/showcase/v1/page_06.png" width="148" alt="MailKit — inbox" /></a>
+<td width="34%" align="center" valign="middle">
+  <a href="https://github.com/shi2644/MailKit"><img src="https://raw.githubusercontent.com/shi2644/MailKit/main/docs/assets/showcase/v1/page_06.png" width="170" alt="MailKit — inbox" /></a>
 </td>
-<td width="60%" valign="top">
+<td width="66%" valign="top">
 <h3><a href="https://github.com/shi2644/MailKit">MailKit</a> · AI email gatekeeper</h3>
 <p>Reads every incoming email, surfaces only what actually needs action, archives the rest, and turns deadlines into calendar events.</p>
 <ul>
@@ -58,28 +53,21 @@ B.Eng., Software Engineering · `2020 – 2024` · GPA 3.87 · 211 university
 <li>Regression evaluation across eight agent categories</li>
 <li>15-page WeChat mini program on FastAPI + PostgreSQL + Redis + Docker</li>
 </ul>
-<p><a href="https://github.com/shi2644/MailKit"><strong>Repository</strong></a> · <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Redis</code> <code>Docker</code></p>
+<p><a href="https://github.com/shi2644/MailKit"><strong>Repository</strong></a></p>
 </td>
 </tr>
 </table>
 
 ## Stack
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/shi2644/shi2644/main/assets/skill-icons.svg" width="498" alt="Python, PyTorch, FastAPI, PostgreSQL, Redis, Docker, Linux, C++, Git" />
-</div>
+**Languages** — Python, C++<br/>
+**ML & serving** — PyTorch, FastAPI<br/>
+**Data & infrastructure** — PostgreSQL, Redis, Docker, Linux, Git
 
 ## Contact
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-226010142@link.cuhk.edu.cn-0EA5E9?style=flat-square&logo=minutemailer&logoColor=white)](mailto:226010142@link.cuhk.edu.cn)
-[![GitHub](https://img.shields.io/badge/GitHub-shi2644-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shi2644)
+Shenzhen · [226010142@link.cuhk.edu.cn](mailto:226010142@link.cuhk.edu.cn) · [github.com/shi2644](https://github.com/shi2644)
 
-<sub>Shenzhen · open to 2027 summer internships</sub>
-
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/shi2644/shi2644/main/assets/footer.svg" width="100%" alt="" />
 </div>
