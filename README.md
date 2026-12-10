@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shi2644/shi2644/main/assets/typing.svg" width="780" alt="Building LLM applications end to end" />
+  <img src="https://raw.githubusercontent.com/shi2644/shi2644/main/assets/typing-line.svg" width="780" alt="Building LLM applications end to end" />
 </div>
 
 <div align="center">
