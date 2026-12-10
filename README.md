@@ -3,7 +3,11 @@
 </div>
 
 <div align="center">
-  <sub><a href="#education">Education</a> · <a href="#experience">Experience</a> · <a href="#projects">Projects</a> · <a href="#toolbox">Toolbox</a> · <a href="#contact">Contact</a></sub>
+  <img src="https://raw.githubusercontent.com/shi2644/shi2644/main/assets/typing.svg" width="780" alt="Building LLM applications end to end" />
+</div>
+
+<div align="center">
+  <sub><a href="#education">Education</a> · <a href="#experience">Experience</a> · <a href="#projects">Projects</a> · <a href="#stack">Stack</a> · <a href="#contact">Contact</a></sub>
 </div>
 
 ## About
@@ -59,20 +63,10 @@ B.Eng., Software Engineering · `2020 – 2024` · GPA 3.87 · 211 university
 </tr>
 </table>
 
-## Toolbox
+## Stack
 
 <div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
+  <img src="https://raw.githubusercontent.com/shi2644/shi2644/main/assets/skill-icons.svg" width="498" alt="Python, PyTorch, FastAPI, PostgreSQL, Redis, Docker, Linux, C++, Git" />
 </div>
 
 ## Contact
@@ -84,4 +78,8 @@ B.Eng., Software Engineering · `2020 – 2024` · GPA 3.87 · 211 university
 
 <sub>Shenzhen · open to 2027 summer internships</sub>
 
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/shi2644/shi2644/main/assets/footer.svg" width="100%" alt="" />
 </div>
