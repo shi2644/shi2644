@@ -56,6 +56,22 @@ B.Eng., Software Engineering · `2020 – 2024` · GPA 3.87 · 211 university
 <p><a href="https://github.com/shi2644/MailKit"><strong>Repository</strong></a></p>
 </td>
 </tr>
+<tr>
+<td width="34%" align="center" valign="middle">
+  <a href="https://github.com/shi2644/thermal-trigger-defect-detection"><img src="https://raw.githubusercontent.com/shi2644/thermal-trigger-defect-detection/main/outputs/figures/prediction_timeline_EU-02.png" width="170" alt="Thermal trigger defect detection" /></a>
+</td>
+<td width="66%" valign="top">
+<h3><a href="https://github.com/shi2644/thermal-trigger-defect-detection">Thermal Trigger Defect Detection</a> · PIR trigger QA</h3>
+<p>Reproduction of an industrial thermal-camera pipeline: sliding-window model plus ±2s event matching, producing missed / false trigger lists.</p>
+<ul>
+<li>50-dim features + GBDT; lightweight CNN + LSTM / Mean</li>
+<li>Per-device median/IQR normalization; whole-country OOD test</li>
+<li>Missed 5.71% / false 19.51% on synthetic business eval</li>
+<li>5,748 windows across 12 devices / 4 countries</li>
+</ul>
+<p><a href="https://github.com/shi2644/thermal-trigger-defect-detection"><strong>Repository</strong></a></p>
+</td>
+</tr>
 </table>
 
 ## Stack
