@@ -68,6 +68,6 @@ B.Eng., Software Engineering · `2020 – 2024` · GPA 3.87 · 211 university
 
 <div align="center">
 
-Shenzhen · [226010142@link.cuhk.edu.cn](mailto:226010142@link.cuhk.edu.cn) · [github.com/shi2644](https://github.com/shi2644)
+Shenzhen · [shihaoyu202509@163.com](mailto:shihaoyu202509@163.com) · [github.com/shi2644](https://github.com/shi2644)
 
 </div>
